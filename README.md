@@ -4,7 +4,8 @@ Voz & Violão · 28 anos de carreira · Shows e transmissões ao vivo
 ## Ecossistema
 
 - **Site oficial** → https://guilhermebulla.github.io
-  Portfolio público para contratantes. Documento técnico do repo: `SITE.md` na raiz.
+  Portfolio público para contratantes. Documentação técnica em `docs/`
+  (comece por `docs/ARQUITETURA.md`).
 - **AoVivokê** → github.com/guilhermebulla/karaoke
   Kit local de fila de karaokê offline (Node puro; telão + pedidos por celular).
 - **Editor de repertório** → repo privado `editor-repertorio`
@@ -18,6 +19,7 @@ Voz & Violão · 28 anos de carreira · Shows e transmissões ao vivo
 
 ## Regra para IAs
 
-Toda tarefa técnica sobre o site começa pelo `SITE.md` do repo
-guilhermebulla.github.io — fonte da verdade de arquitetura, identidade
-visual e decisões fechadas.
+Toda tarefa técnica sobre o site começa pelo `AGENTS.md` do repo
+guilhermebulla.github.io — contrato de trabalho e mapa de leitura. A
+arquitetura vive em `docs/ARQUITETURA.md`; as decisões fechadas, em
+`docs/ARQUITETURA.md` §8.
