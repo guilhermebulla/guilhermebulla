@@ -1,5 +1,5 @@
 # Guilherme Bulla — BullaAcoustic
-Voz & Violão · 29 anos de carreira · Shows e transmissões ao vivo
+Voz & Violão · na estrada desde 1997 · Shows e transmissões ao vivo
 
 ## Ecossistema
 
